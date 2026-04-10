@@ -56,7 +56,7 @@
   },
   "dependencies": {
     "fs-extra": "^0.22.1",
-    "lodash": "^3.10.1"
+    "lodash": "^4.18.1"
   },
   "engines": {
     "node": ">=0.12.0"
